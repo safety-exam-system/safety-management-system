@@ -20,15 +20,15 @@ export default function Home() {
         <div className="mx-auto max-w-7xl px-5 py-6 md:px-10">
           <div className="flex items-center gap-4">
             <div className="flex h-14 w-14 items-center justify-center rounded-2xl border border-blue-400/30 bg-blue-600 text-3xl font-bold">
-              E
+              H
             </div>
 
             <div>
               <h1 className="text-xl font-bold tracking-wide md:text-3xl">
-                EHS Management System
+                HSE Management System
               </h1>
               <p className="mt-1 text-xs text-slate-300 md:text-sm">
-                Environment, Health & Safety Management System
+                Health, Safety & Environment Management System
               </p>
             </div>
           </div>
@@ -79,7 +79,7 @@ export default function Home() {
         </div>
 
         <footer className="mt-10 border-t border-slate-200 pt-6 text-center text-xs text-slate-500 md:mt-14 md:text-sm">
-          EHS Management System ©️ 2026. All Rights Reserved.
+          HSE Management System ©️ 2026. All Rights Reserved.
         </footer>
       </section>
     </main>
