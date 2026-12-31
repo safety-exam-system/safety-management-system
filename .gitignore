@@ -39,3 +39,22 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# Android build files
+/android-app/.gradle/
+/android-app/build/
+/android-app/app/build/
+/android-app/local.properties
+
+# Local backup files
+/package.json.backup-*
+/package-lock.json.backup-*
+/android-app/*.backup-*
+
+# Android sensitive and unnecessary files
+/android-app/android.keystore
+/android-app/*.apk
+/android-app/.DS_Store
+/android-app/**/.DS_Store
+/android-app/app/*.backup-*
+/android-app/*.backup-*

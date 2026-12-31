@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "676924454697",
+    "project_id": "hse-central-notification",
+    "storage_bucket": "hse-central-notification.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:676924454697:android:4957f8d112e6163154a938",
+        "android_client_info": {
+          "package_name": "app.vercel.ehs_management_system.twa"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDWSsftrc88zIQBwgDLG_mJgiPq4jkpE2A"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
